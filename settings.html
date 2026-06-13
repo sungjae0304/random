@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>명단 관리 - 랜덤 발표자 뽑기</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+</head>
+<body class="settings-page">
+    <div class="app-container settings-container">
+        <a href="index.html" class="back-btn" title="뒤로 가기">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+              <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8z"/>
+            </svg>
+            돌아가기
+        </a>
+
+        <header>
+            <h1>학생 명단 관리</h1>
+        </header>
+
+        <main class="settings-content">
+            <div class="add-form glass-panel">
+                <h2>새 학생 추가</h2>
+                <form id="addStudentForm">
+                    <div class="input-group">
+                        <label for="studentNumInput">번호</label>
+                        <input type="number" id="studentNumInput" required min="1" placeholder="예: 1">
+                    </div>
+                    <div class="input-group">
+                        <label for="studentNameInput">이름</label>
+                        <input type="text" id="studentNameInput" required placeholder="예: 홍길동">
+                    </div>
+                    <button type="submit" class="primary-btn">추가하기</button>
+                </form>
+            </div>
+
+            <div class="student-list-container glass-panel">
+                <div class="list-header">
+                    <h2>등록된 학생 목록</h2>
+                    <span id="totalCount" class="badge">총 0명</span>
+                </div>
+                <div class="list-actions">
+                    <button id="clearAllBtn" class="danger-btn">전체 삭제</button>
+                    <button id="addDummyBtn" class="secondary-btn">테스트 데이터 추가</button>
+                </div>
+                <ul id="studentList" class="student-list">
+                    <!-- List items will be injected here via JS -->
+                </ul>
+                <div id="emptyState" class="empty-state">
+                    등록된 학생이 없습니다.<br>위에서 학생을 추가해주세요!
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Background Decoration -->
+    <div class="bg-shape shape1"></div>
+    <div class="bg-shape shape2"></div>
+    <div class="bg-shape shape3"></div>
+
+    <script src="settings.js"></script>
+</body>
+</html>
