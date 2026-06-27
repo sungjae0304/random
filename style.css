@@ -398,3 +398,127 @@ form { display: flex; gap: 15px; align-items: flex-end; flex-wrap: wrap; }
 
 .empty-state { text-align: center; padding: 40px; color: var(--text-light); font-size: 1.3rem; display: none; }
 .empty-state.show { display: block; }
+
+/* Footer Styles */
+.app-footer {
+    width: 100%;
+    margin-top: 40px;
+    padding: 20px 10px;
+    text-align: center;
+    color: var(--text-light);
+    font-size: 0.9rem;
+    position: relative;
+    z-index: 10;
+}
+
+.footer-links {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: var(--primary-dark);
+    text-decoration: none;
+    cursor: pointer;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-info p {
+    margin: 5px 0;
+    line-height: 1.4;
+}
+
+/* Modal Styles */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.modal-overlay.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-content {
+    background: white;
+    width: 90%;
+    max-width: 700px;
+    max-height: 80vh;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    transform: translateY(20px);
+    transition: transform 0.3s ease;
+}
+
+.modal-overlay.show .modal-content {
+    transform: translateY(0);
+}
+
+.close-modal {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #999;
+    line-height: 1;
+    border: none;
+    background: transparent;
+}
+
+.close-modal:hover {
+    color: #333;
+}
+
+.modal-content h2 {
+    margin-bottom: 15px;
+    color: var(--primary-dark);
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.modal-body {
+    overflow-y: auto;
+    padding-right: 10px;
+    flex: 1;
+    line-height: 1.6;
+    text-align: left;
+    font-size: 1rem;
+    color: #333;
+}
+
+.modal-body h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    color: #222;
+}
+
+.modal-body ul, .modal-body ol {
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.modal-body p {
+    margin-bottom: 10px;
+}
